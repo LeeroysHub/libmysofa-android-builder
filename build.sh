@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source ../../AVP/android-setup-light.sh
+source ../../setup_build_env.sh
 
 LOCAL_PATH=$($READLINK -f .)
 mkdir -p ../prebuilt/libmysofa
